@@ -52,7 +52,7 @@
         "@id": "https://juanulisespv.github.io/wingfoileuskadi/#organization",
         "name": "Wingfoil Euskadi",
         "url": "https://juanulisespv.github.io/wingfoileuskadi/",
-        "logo": "https://juanulisespv.github.io/wingfoileuskadi/img/logo_wingfoileuskadi.webp",
+        "logo": "https://juanulisespv.github.io/wingfoileuskadi/img/logo.jpeg",
         "description": "Escuela oficial de Wingfoil en Álava (País Vasco), ubicada en el embalse de Ullibarri-Gamboa (Garaio, Landa, Náutico).",
         "address": {
           "@type": "PostalAddress",
@@ -112,7 +112,7 @@
       <div class="scroll-progress-bar" id="scroll-progress"></div>
       <div class="container header-container">
         <a href="#inicio" class="logo-link">
-          <img src="img/logo_wingfoileuskadi.webp" alt="Wingfoil Euskadi Logo" class="logo-img" width="360" height="92"
+          <img src="img/logo.jpeg" alt="Wingfoil Euskadi Logo" class="logo-img" width="92" height="92"
             fetchpriority="high">
         </a>
 
@@ -146,9 +146,9 @@
           <div class="container hero-grid">
             <div class="hero-text-content">
               <h1 class="hero-title">Wingfoil Euskadi</h1>
-              <p class="hero-subtitle">Aprende Wingfoil en agua plana, con vientos de diferentes rumbos y un instructor
-                con radio-casco pendiente de ti en todo momento. Navegamos también con vientos del Sur, gracias a las
-                condiciones del embalse de Ullibarri-Gamboa.</p>
+              <p class="hero-subtitle">Aprende Wingfoil, Parawing y Snowkite con un instructor con radio-casco pendiente
+                de ti en todo momento. Cursos en dos jornadas en agua plana, campa o nieve, aprovechando las mejores
+                condiciones en el embalse de Ullibarri-Gamboa y spots de Euskadi.</p>
               <div class="hero-actions">
                 <a href="#escuela" class="btn btn-primary">Ver Cursos</a>
                 <a href="#contacto" class="btn btn-secondary">Contactar</a>
@@ -177,8 +177,9 @@
                 <p>El Wingfoil combina un ala de mano (wing) con un foil que eleva la tabla sobre el agua, creando una
                   sensación de vuelo única. Y aunque desde fuera pueda parecer complicado, con la técnica adecuada es un
                   deporte que se aprende de forma progresiva y divertida.</p>
-                <p>Somos <strong>Wingfoil Euskadi</strong>, una escuela especializada en la enseñanza de Wingfoil en el
-                  embalse de Ullibarri-Gamboa, en Álava.</p>
+                <p>Somos <strong>Wingfoil Euskadi</strong>, una escuela especializada en la enseñanza de
+                  <strong>Wingfoil, Parawing y Snowkite</strong>, con base acuática en el embalse de Ullibarri-Gamboa,
+                  en Álava.</p>
                 <p>Hemos elegido este entorno porque sus condiciones de agua plana y su particular orografía permiten
                   aprovechar vientos de diferentes direcciones, incluidos los vientos del Sur. Esto nos da más
                   posibilidades para adaptar cada sesión a las condiciones del día.</p>
@@ -206,113 +207,375 @@
       <section id="escuela" class="section section-bg section-anchor">
         <div class="container">
           <div class="section-header">
-            <span class="badge">Nuestros Cursos</span>
-            <h2 class="section-title">Aprende Wingfoil en Euskadi</h2>
-            <p>Ofrecemos cursos de iniciación, clases para parejas y sesiones de perfeccionamiento, adaptadas a tu nivel
-              y a las condiciones del día.</p>
+            <span class="badge">Nuestros Cursos · 2 Jornadas</span>
+            <h2 class="section-title">Aprende Wingfoil, Parawing y Snowkite</h2>
+            <p>Nuestros cursos constan de <strong>dos jornadas</strong>: la primera de <strong>iniciación</strong> y la
+              segunda de <strong>perfeccionamiento</strong>, adaptadas a tu ritmo y con acompañamiento continuo después
+              del curso.</p>
           </div>
 
-          <!-- Courses Cards Grid -->
-          <div class="grid-3" style="margin-bottom: 50px;">
+          <!-- Discipline Tabs -->
+          <div class="discipline-tabs" role="tablist" aria-label="Disciplinas de la escuela">
+            <button type="button" class="discipline-tab active" role="tab" aria-selected="true"
+              data-discipline="wingfoil">
+              <span>🏄‍♂️</span> Wingfoil
+            </button>
+            <button type="button" class="discipline-tab" role="tab" aria-selected="false" data-discipline="parawing">
+              <span>🪂</span> Parawing
+            </button>
+            <button type="button" class="discipline-tab" role="tab" aria-selected="false" data-discipline="snowkite">
+              <span>❄️</span> Snowkite
+            </button>
+          </div>
 
-            <!-- Card 1: Curso Individual -->
-            <div class="card"
-              style="padding: 0; overflow: hidden; display: flex; flex-direction: column; position: relative; border: 2px solid var(--accent-teal);">
-              <div
-                style="position: absolute; top: 12px; right: 12px; background: var(--accent-teal); color: white; padding: 4px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem; z-index: 3;">
-                Recomendado</div>
-              <div class="course-card-image-wrapper">
-                <img src="img/chica_1.webp" alt="Curso Individual Wingfoil" class="course-card-image" width="658"
-                  height="438" loading="lazy">
-              </div>
-              <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
-                <div class="card-icon"
-                  style="margin-top: -40px; position: relative; z-index: 2; border: 3px solid white;">1</div>
-                <h3 class="card-title">Curso Individual</h3>
-                <div style="display: flex; align-items: baseline; gap: 6px; margin: 8px 0 12px 0;">
-                  <span style="font-size: 2rem; font-weight: 800; color: var(--accent-teal);">210€</span>
-                  <span style="font-size: 0.9rem; color: var(--text-light); font-weight: 600;">/ 3 horas</span>
+          <!-- Panel 1: Wingfoil -->
+          <div class="discipline-panel active" id="panel-wingfoil" role="tabpanel">
+            <div class="grid-3" style="margin-bottom: 40px;">
+
+              <!-- Wingfoil Día 1: Iniciación -->
+              <div class="card"
+                style="padding: 0; overflow: hidden; display: flex; flex-direction: column; position: relative; border: 2px solid var(--accent-teal);">
+                <div
+                  style="position: absolute; top: 12px; right: 12px; background: var(--accent-teal); color: white; padding: 4px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem; z-index: 3;">
+                  Jornada 1 · 70 €/h</div>
+                <div class="course-card-image-wrapper">
+                  <img src="img/chica-tierra.webp" alt="Curso Wingfoil Jornada 1 Iniciación" class="course-card-image"
+                    width="658" height="438" loading="lazy">
                 </div>
-                <p class="card-text" style="font-weight: 500;">El instructor está contigo durante toda la sesión,
-                  corrigiendo tu técnica y guiando tu progresión.</p>
-                <ul style="margin: 16px 0 20px 20px; color: var(--text-secondary); font-size: 0.9rem;">
-                  <li style="margin-bottom: 6px;">Atención 100% individualizada en agua plana.</li>
-                  <li style="margin-bottom: 6px;">Radio-casco para comunicación directa constante.</li>
-                  <li style="margin-bottom: 6px;">Manejo de ala, técnica de foil y navegación.</li>
-                  <li style="margin-bottom: 6px;">Todo el equipamiento F-One / Manera incluido.</li>
-                </ul>
-                <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
-                  <button class="btn btn-primary btn-book-course" data-course="Individual (210€ - 3h)" data-price="210"
-                    style="width: 100%; justify-content: center;">
-                    💳 Reservar Curso — 210€
-                  </button>
+                <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
+                  <div class="card-icon"
+                    style="margin-top: -40px; position: relative; z-index: 2; border: 3px solid white;">1</div>
+                  <h3 class="card-title">Día 1 · Iniciación</h3>
+                  <div style="display: flex; align-items: baseline; gap: 6px; margin: 8px 0 12px 0;">
+                    <span style="font-size: 2rem; font-weight: 800; color: var(--accent-teal);">210€</span>
+                    <span style="font-size: 0.9rem; color: var(--text-light); font-weight: 600;">/ 3 horas
+                      (70€/h)</span>
+                  </div>
+                  <p class="card-text" style="font-weight: 500;">Mecanización de los movimientos en tierra para
+                    ejecutarlos después en el agua de forma progresiva.</p>
+                  <ul style="margin: 16px 0 20px 20px; color: var(--text-secondary); font-size: 0.9rem;">
+                    <li style="margin-bottom: 6px;">Posición de ceñida (upwind) y de deriva (downwind).</li>
+                    <li style="margin-bottom: 6px;">Navegación, cambio de dirección, cambio de manos y de pies.</li>
+                    <li style="margin-bottom: 6px;">Paso de rodillas a ponerse de pie sobre la tabla.</li>
+                    <li style="margin-bottom: 6px;">Bombeo de wing y de tabla en tierra y en el agua.</li>
+                    <li style="margin-bottom: 6px;">Todo el equipamiento F-One / Manera y radio-casco incluidos.</li>
+                  </ul>
+                  <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
+                    <button class="btn btn-primary btn-book-course" data-course="Wingfoil Día 1 - Iniciación (3h)"
+                      data-price="210" style="width: 100%; justify-content: center;">
+                      💳 Reservar Día 1 — 210€
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Wingfoil Día 2: Perfeccionamiento -->
+              <div class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                <div
+                  style="position: absolute; top: 12px; right: 12px; background: var(--text-primary); color: white; padding: 4px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem; z-index: 3;">
+                  Jornada 2 · 70 €/h</div>
+                <div class="course-card-image-wrapper">
+                  <img src="img/chico-ala.webp" alt="Curso Wingfoil Jornada 2 Perfeccionamiento"
+                    class="course-card-image" width="674" height="368" loading="lazy">
+                </div>
+                <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
+                  <div class="card-icon"
+                    style="margin-top: -40px; position: relative; z-index: 2; border: 3px solid white;">2</div>
+                  <h3 class="card-title">Día 2 · Perfeccionamiento</h3>
+                  <div style="display: flex; align-items: baseline; gap: 6px; margin: 8px 0 12px 0;">
+                    <span style="font-size: 2rem; font-weight: 800; color: var(--text-primary);">140€</span>
+                    <span style="font-size: 0.9rem; color: var(--text-light); font-weight: 600;">/ 2 horas
+                      (70€/h)</span>
+                  </div>
+                  <p class="card-text" style="font-weight: 500;">Repaso del primer día e incidencia en el bombeo para
+                    sentir velocidad y buscar tus primeros vuelos.</p>
+                  <ul style="margin: 16px 0 20px 20px; color: var(--text-secondary); font-size: 0.9rem;">
+                    <li style="margin-bottom: 6px;">Repaso de todos los movimientos y transiciones del Día 1.</li>
+                    <li style="margin-bottom: 6px;">Trabajo intensivo en bombeos de wing y de tabla.</li>
+                    <li style="margin-bottom: 6px;">Objetivo cumplido al ejecutar bien el bombeo (aunque aún no te
+                      eleves).</li>
+                    <li style="margin-bottom: 6px;">Opción de curso adicional de perfeccionamiento para asentar el
+                      vuelo.</li>
+                  </ul>
+                  <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
+                    <button class="btn btn-primary btn-book-course"
+                      data-course="Wingfoil Día 2 - Perfeccionamiento (2h)" data-price="140"
+                      style="width: 100%; justify-content: center;">
+                      💳 Reservar Día 2 — 140€
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Wingfoil Curso por Parejas -->
+              <div class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                <div class="course-card-image-wrapper">
+                  <img src="img/pareja_2.webp" alt="Curso por Parejas Wingfoil" class="course-card-image" width="662"
+                    height="441" loading="lazy">
+                </div>
+                <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
+                  <div class="card-icon"
+                    style="background-color: var(--accent-lime-light); color: var(--accent-lime-hover); margin-top: -40px; position: relative; z-index: 2; border: 3px solid white;">
+                    👥</div>
+                  <h3 class="card-title">Curso por Parejas</h3>
+                  <div style="display: flex; align-items: baseline; gap: 6px; margin: 8px 0 12px 0;">
+                    <span style="font-size: 2rem; font-weight: 800; color: var(--text-primary);">300€</span>
+                    <span style="font-size: 0.9rem; color: var(--text-light); font-weight: 600;">/ 3 horas
+                      (150€/pers)</span>
+                  </div>
+                  <p class="card-text" style="font-weight: 500;">También puedes hacer la jornada de iniciación con un
+                    amigo o pareja y compartir la experiencia.</p>
+                  <ul style="margin: 16px 0 20px 20px; color: var(--text-secondary); font-size: 0.9rem;">
+                    <li style="margin-bottom: 6px;">Instrucción compartida para 2 personas.</li>
+                    <li style="margin-bottom: 6px;">Conceptos básicos de seguridad, viento y ceñida.</li>
+                    <li style="margin-bottom: 6px;">Mecanización en tierra y práctica activa en agua plana.</li>
+                    <li style="margin-bottom: 6px;">Todo el material técnico F-One / Manera incluido.</li>
+                  </ul>
+                  <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
+                    <button class="btn btn-primary btn-book-course" data-course="Wingfoil Parejas (3h)" data-price="300"
+                      style="width: 100%; justify-content: center; background-color: var(--accent-lime-hover);">
+                      💳 Reservar Parejas — 300€
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Panel 2: Parawing -->
+          <div class="discipline-panel" id="panel-parawing" role="tabpanel">
+            <div class="grid-3" style="margin-bottom: 40px;">
+
+              <!-- Parawing Día 1: Iniciación -->
+              <div class="card"
+                style="padding: 0; overflow: hidden; display: flex; flex-direction: column; position: relative; border: 2px solid var(--accent-teal);">
+                <div
+                  style="position: absolute; top: 12px; right: 12px; background: var(--accent-teal); color: white; padding: 4px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem; z-index: 3;">
+                  Jornada 1 · 70 €/h</div>
+                <div class="course-card-image-wrapper">
+                  <img src="img/chica_1.webp" alt="Curso Parawing Jornada 1 Iniciación" class="course-card-image"
+                    width="658" height="438" loading="lazy">
+                </div>
+                <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
+                  <div class="card-icon"
+                    style="margin-top: -40px; position: relative; z-index: 2; border: 3px solid white;">1</div>
+                  <h3 class="card-title">Día 1 · Iniciación Parawing</h3>
+                  <div style="display: flex; align-items: baseline; gap: 6px; margin: 8px 0 12px 0;">
+                    <span style="font-size: 2rem; font-weight: 800; color: var(--accent-teal);">210€</span>
+                    <span style="font-size: 0.9rem; color: var(--text-light); font-weight: 600;">/ 3 horas
+                      (70€/h)</span>
+                  </div>
+                  <p class="card-text" style="font-weight: 500;">Misma metodología progresiva en dos jornadas:
+                    mecanización en tierra y traslado directo al agua.</p>
+                  <ul style="margin: 16px 0 20px 20px; color: var(--text-secondary); font-size: 0.9rem;">
+                    <li style="margin-bottom: 6px;">Posición de ceñida (upwind) y de deriva (downwind).</li>
+                    <li style="margin-bottom: 6px;">Navegación, cambio de dirección, manos y pies.</li>
+                    <li style="margin-bottom: 6px;">Paso de rodillas a ponerse de pie y bombeo de tabla.</li>
+                    <li style="margin-bottom: 6px;">Práctica guiada en el agua para mecanizar movimientos.</li>
+                  </ul>
+                  <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
+                    <button class="btn btn-primary btn-book-course" data-course="Parawing Día 1 - Iniciación (3h)"
+                      data-price="210" style="width: 100%; justify-content: center;">
+                      💳 Reservar Día 1 — 210€
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Parawing Día 2: Perfeccionamiento -->
+              <div class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                <div
+                  style="position: absolute; top: 12px; right: 12px; background: var(--text-primary); color: white; padding: 4px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem; z-index: 3;">
+                  Jornada 2 · 70 €/h</div>
+                <div class="course-card-image-wrapper">
+                  <img src="img/chico-navegando.webp" alt="Curso Parawing Jornada 2 Perfeccionamiento"
+                    class="course-card-image" width="674" height="368" loading="lazy">
+                </div>
+                <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
+                  <div class="card-icon"
+                    style="margin-top: -40px; position: relative; z-index: 2; border: 3px solid white;">2</div>
+                  <h3 class="card-title">Día 2 · Perfeccionamiento</h3>
+                  <div style="display: flex; align-items: baseline; gap: 6px; margin: 8px 0 12px 0;">
+                    <span style="font-size: 2rem; font-weight: 800; color: var(--text-primary);">140€</span>
+                    <span style="font-size: 0.9rem; color: var(--text-light); font-weight: 600;">/ 2 horas
+                      (70€/h)</span>
+                  </div>
+                  <p class="card-text" style="font-weight: 500;">Repaso del Día 1 y foco en bombeo para experimentar la
+                    velocidad en la tabla y los primeros vuelos.</p>
+                  <ul style="margin: 16px 0 20px 20px; color: var(--text-secondary); font-size: 0.9rem;">
+                    <li style="margin-bottom: 6px;">Repaso completo de las maniobras del primer día.</li>
+                    <li style="margin-bottom: 6px;">Bombeo de parawing y tabla para despegar sobre el foil.</li>
+                    <li style="margin-bottom: 6px;">Objetivos cumplidos al ejecutar bien la técnica de bombeo.</li>
+                    <li style="margin-bottom: 6px;">Curso adicional disponible para consolidar el vuelo.</li>
+                  </ul>
+                  <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
+                    <button class="btn btn-primary btn-book-course"
+                      data-course="Parawing Día 2 - Perfeccionamiento (2h)" data-price="140"
+                      style="width: 100%; justify-content: center;">
+                      💳 Reservar Día 2 — 140€
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Parawing Parejas / A medida -->
+              <div class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                <div class="course-card-image-wrapper">
+                  <img src="img/pareja.webp" alt="Curso Parawing por Parejas" class="course-card-image" width="662"
+                    height="441" loading="lazy">
+                </div>
+                <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
+                  <div class="card-icon"
+                    style="background-color: var(--accent-lime-light); color: var(--accent-lime-hover); margin-top: -40px; position: relative; z-index: 2; border: 3px solid white;">
+                    👥</div>
+                  <h3 class="card-title">Pack Completo / Parejas</h3>
+                  <div style="display: flex; align-items: baseline; gap: 6px; margin: 8px 0 12px 0;">
+                    <span style="font-size: 2rem; font-weight: 800; color: var(--text-primary);">350€</span>
+                    <span style="font-size: 0.9rem; color: var(--text-light); font-weight: 600;">/ 2 jornadas
+                      (5h)</span>
+                  </div>
+                  <p class="card-text" style="font-weight: 500;">Reserva las dos jornadas juntas o consulta modalidad en
+                    pareja para aprender Parawing desde cero.</p>
+                  <ul style="margin: 16px 0 20px 20px; color: var(--text-secondary); font-size: 0.9rem;">
+                    <li style="margin-bottom: 6px;">3 horas Día 1 + 2 horas Día 2 a 70 €/h.</li>
+                    <li style="margin-bottom: 6px;">Adaptación total al nivel previo del alumno.</li>
+                    <li style="margin-bottom: 6px;">Material completo y comunicación por radio-casco.</li>
+                    <li style="margin-bottom: 6px;">Posibilidad de formato compartido bajo consulta.</li>
+                  </ul>
+                  <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
+                    <button class="btn btn-primary btn-book-course" data-course="Parawing Pack 2 Jornadas (5h)"
+                      data-price="350"
+                      style="width: 100%; justify-content: center; background-color: var(--accent-lime-hover);">
+                      💳 Reservar Pack 2 Días — 350€
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Panel 3: Snowkite -->
+          <div class="discipline-panel" id="panel-snowkite" role="tabpanel">
+            <div class="grid-2" style="margin-bottom: 40px;">
+
+              <!-- Snowkite Día 1: Iniciación -->
+              <div class="card"
+                style="padding: 0; overflow: hidden; display: flex; flex-direction: column; position: relative; border: 2px solid var(--accent-teal);">
+                <div
+                  style="position: absolute; top: 12px; right: 12px; background: var(--accent-teal); color: white; padding: 4px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem; z-index: 3;">
+                  Jornada 1 · Iniciación</div>
+                <div class="course-card-image-wrapper">
+                  <img src="img/chico_aprendiendo.webp" alt="Curso Snowkite Jornada 1 Iniciación"
+                    class="course-card-image" width="658" height="438" loading="lazy">
+                </div>
+                <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
+                  <div class="card-icon"
+                    style="margin-top: -40px; position: relative; z-index: 2; border: 3px solid white;">1</div>
+                  <h3 class="card-title">Día 1 · Iniciación Snowkite</h3>
+                  <div class="snowkite-rates">
+                    <div class="snowkite-rate-pill">
+                      <strong>80 €/h</strong> en nieve <span>(sesiones de 3 a 4h)</span>
+                    </div>
+                    <div class="snowkite-rate-pill">
+                      <strong>70 €/h</strong> en campa o playa <span>(sesiones de 2 a 3h)</span>
+                    </div>
+                  </div>
+                  <p class="card-text" style="font-weight: 500;">Mecanización del kite en nieve o en campa, nociones
+                    aerodinámicas y control autónomo con seguridad.</p>
+                  <ul style="margin: 16px 0 20px 20px; color: var(--text-secondary); font-size: 0.9rem;">
+                    <li style="margin-bottom: 6px;">Aerodinámica: vientos de valle, meteorológicos, térmicos, altura y
+                      ventana de viento.</li>
+                    <li style="margin-bottom: 6px;">Subir/bajar el kite de forma autónoma con 5.ª línea y asegurarlo en
+                      la nieve.</li>
+                    <li style="margin-bottom: 6px;">Ceñida (upwind), deriva (downwind) en plano o poca pendiente,
+                      navegación y cambios de dirección.</li>
+                    <li style="margin-bottom: 6px;">Transición sentado a de pie (snowboard) o desplazamiento lateral
+                      (esquís).</li>
+                    <li style="margin-bottom: 6px;">Subida con ochos o kiteloops y bajada en el borde de la ventana
+                      apoyándonos en la cometa.</li>
+                  </ul>
+                  <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
+                    <button class="btn btn-primary btn-book-course"
+                      data-course="Snowkite Día 1 - Iniciación (Nieve 80€/h · Campa/Playa 70€/h)"
+                      data-price="80€/h nieve · 70€/h campa" style="width: 100%; justify-content: center;">
+                      💳 Solicitar / Reservar Día 1
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Snowkite Día 2: Perfeccionamiento -->
+              <div class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                <div
+                  style="position: absolute; top: 12px; right: 12px; background: var(--text-primary); color: white; padding: 4px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem; z-index: 3;">
+                  Jornada 2 · Perfeccionamiento</div>
+                <div class="course-card-image-wrapper">
+                  <img src="img/chico_navegando.webp" alt="Curso Snowkite Jornada 2 Perfeccionamiento"
+                    class="course-card-image" width="674" height="368" loading="lazy">
+                </div>
+                <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
+                  <div class="card-icon"
+                    style="margin-top: -40px; position: relative; z-index: 2; border: 3px solid white;">2</div>
+                  <h3 class="card-title">Día 2 · Perfeccionamiento Snowkite</h3>
+                  <div class="snowkite-rates">
+                    <div class="snowkite-rate-pill">
+                      <strong>80 €/h</strong> en nieve <span>(sesiones de 3 a 4h)</span>
+                    </div>
+                    <div class="snowkite-rate-pill">
+                      <strong>70 €/h</strong> en campa o playa <span>(sesiones de 2 a 3h)</span>
+                    </div>
+                  </div>
+                  <p class="card-text" style="font-weight: 500;">Repaso completo del primer día y evolución hacia
+                    pendientes con mayor inclinación y control de potencia.</p>
+                  <ul style="margin: 16px 0 20px 20px; color: var(--text-secondary); font-size: 0.9rem;">
+                    <li style="margin-bottom: 6px;">Repaso de seguridad, 5.ª línea y maniobras del Día 1.</li>
+                    <li style="margin-bottom: 6px;">Paso a pendientes con más inclinación para gestionar la potencia del
+                      kite en subida.</li>
+                    <li style="margin-bottom: 6px;">Cambios de dirección y control de velocidad en bajada apoyándonos en
+                      el kite.</li>
+                    <li style="margin-bottom: 6px;">Objetivos cumplidos al ejecutar correctamente todos los
+                      movimientos.</li>
+                  </ul>
+                  <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
+                    <button class="btn btn-primary btn-book-course"
+                      data-course="Snowkite Día 2 - Perfeccionamiento (Nieve 80€/h · Campa/Playa 70€/h)"
+                      data-price="80€/h nieve · 70€/h campa" style="width: 100%; justify-content: center;">
+                      💳 Solicitar / Reservar Día 2
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Shared Post-Course Support Block (Wingfoil, Parawing & Snowkite) -->
+          <div class="post-course-support">
+            <div class="post-course-header">
+              <span class="badge">Después del Curso</span>
+              <h3>Acompañamiento y Progresión Continua</h3>
+              <p>Nuestro trabajo no termina al acabar las dos jornadas: seguimos contigo en tu evolución.</p>
+            </div>
+            <div class="grid-2">
+              <div class="support-item-card">
+                <div class="support-icon">🛠️</div>
+                <div>
+                  <h4>Material de Compra o Alquiler con Supervisión</h4>
+                  <p>Una vez seas capaz de elevarte, te ofrecemos material de compra o alquiler para que sigas
+                    practicando por tu cuenta lo aprendido en el curso con una pequeña supervisión puntual.</p>
+                </div>
+              </div>
+              <div class="support-item-card">
+                <div class="support-icon">🧭</div>
+                <div>
+                  <h4>Spots y Previsiones Meteorológicas</h4>
+                  <p>La escuela te acompaña también cuando ya navegas con tu propio material, indicándote los lugares y
+                    las previsiones meteorológicas de los diferentes spots apropiados para tu nivel.</p>
                 </div>
               </div>
             </div>
-
-            <!-- Card 2: Curso por Parejas -->
-            <div class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
-              <div class="course-card-image-wrapper">
-                <img src="img/pareja_2.webp" alt="Curso por Parejas Wingfoil" class="course-card-image" width="662"
-                  height="441" loading="lazy">
-              </div>
-              <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
-                <div class="card-icon"
-                  style="background-color: var(--accent-lime-light); color: var(--accent-lime-hover); margin-top: -40px; position: relative; z-index: 2; border: 3px solid white;">
-                  2</div>
-                <h3 class="card-title">Curso por Parejas</h3>
-                <div style="display: flex; align-items: baseline; gap: 6px; margin: 8px 0 12px 0;">
-                  <span style="font-size: 2rem; font-weight: 800; color: var(--text-primary);">300€</span>
-                  <span style="font-size: 0.9rem; color: var(--text-light); font-weight: 600;">/ 3 horas
-                    (150€/pers)</span>
-                </div>
-                <p class="card-text" style="font-weight: 500;">También puedes hacer el curso con un amigo o pareja y
-                  compartir la diversión sobre el agua.</p>
-                <ul style="margin: 16px 0 20px 20px; color: var(--text-secondary); font-size: 0.9rem;">
-                  <li style="margin-bottom: 6px;">Instrucción compartida para 2 personas.</li>
-                  <li style="margin-bottom: 6px;">Conceptos básicos de seguridad y viento.</li>
-                  <li style="margin-bottom: 6px;">Control de ala, equilibrio y técnica de ceñida.</li>
-                  <li style="margin-bottom: 6px;">Práctica activa y divertida en agua plana.</li>
-                </ul>
-                <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
-                  <button class="btn btn-primary btn-book-course" data-course="Parejas (300€ - 3h)" data-price="300"
-                    style="width: 100%; justify-content: center; background-color: var(--accent-lime-hover);">
-                    💳 Reservar Curso — 300€
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <!-- Card 3: Curso de Perfeccionamiento -->
-            <div class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
-              <div class="course-card-image-wrapper">
-                <img src="img/chico-ala.webp" alt="Curso de Perfeccionamiento Foil" class="course-card-image"
-                  width="674" height="368" loading="lazy">
-              </div>
-              <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
-                <div class="card-icon"
-                  style="margin-top: -40px; position: relative; z-index: 2; border: 3px solid white;">3</div>
-                <h3 class="card-title">Curso de Perfeccionamiento</h3>
-                <div style="display: flex; align-items: baseline; gap: 6px; margin: 8px 0 12px 0;">
-                  <span style="font-size: 1.5rem; font-weight: 800; color: var(--text-primary);">Consultar</span>
-                  <span style="font-size: 0.9rem; color: var(--text-light); font-weight: 600;">/ A medida</span>
-                </div>
-                <p class="card-text" style="font-weight: 500;">Para riders independientes que desean pulir maniobras
-                  complejas, giros en el aire o navegar con vientos fuertes del Sur.</p>
-                <ul style="margin: 16px 0 20px 20px; color: var(--text-secondary); font-size: 0.9rem;">
-                  <li style="margin-bottom: 6px;">Trasluchadas (Jibes) volando sin tocar agua.</li>
-                  <li style="margin-bottom: 6px;">Viradas (Tacks) básicas y avanzadas.</li>
-                  <li style="margin-bottom: 6px;">Técnicas de bombeo y despegue en Foil.</li>
-                  <li style="margin-bottom: 6px;">Asesoramiento técnico para compra de material.</li>
-                </ul>
-                <div style="margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
-                  <a href="#contacto" class="btn btn-secondary" style="width: 100%; justify-content: center;">
-                    📩 Solicitar Información
-                  </a>
-                </div>
-              </div>
-            </div>
-
           </div>
 
           <!-- Wizard Recommendation Sub-Section (Ocultado temporalmente) -->
@@ -1183,7 +1446,7 @@
     <footer class="footer">
       <div class="container">
         <a href="#inicio" class="footer-logo">
-          <img src="img/logo_wingfoileuskadi.webp" alt="Wingfoil Euskadi" class="footer-logo-img" width="340"
+          <img src="img/logo.jpeg" alt="Wingfoil Euskadi" class="footer-logo-img" width="85"
             height="85" loading="lazy">
         </a>
         <p style="margin-bottom: 20px;">Aprende Wingfoil en el pantano de Ullibarri, Álava.</p>

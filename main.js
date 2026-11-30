@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initWizard();
   initCatalog();
   initContact();
+  initDisciplineTabs();
   initCourseModal();
   initBackgroundVideos();
   initCookieConsent();
@@ -992,6 +993,32 @@ function showToast(message, type = 'success') {
 }
 
 // ==========================================
+// DISCIPLINE TABS (Wingfoil / Parawing / Snowkite)
+// ==========================================
+function initDisciplineTabs() {
+  const tabs = document.querySelectorAll('.discipline-tab');
+  const panels = document.querySelectorAll('.discipline-panel');
+  if (!tabs.length || !panels.length) return;
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const target = tab.getAttribute('data-discipline');
+
+      tabs.forEach(t => {
+        t.classList.remove('active');
+        t.setAttribute('aria-selected', 'false');
+      });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected', 'true');
+
+      panels.forEach(panel => {
+        panel.classList.toggle('active', panel.id === `panel-${target}`);
+      });
+    });
+  });
+}
+
+// ==========================================
 // COURSE BOOKING & STRIPE MODAL
 // ==========================================
 function initCourseModal() {
@@ -1008,11 +1035,16 @@ function initCourseModal() {
   let currentCourseName = '';
   let currentCoursePrice = '';
 
+  function formatPrice(price) {
+    if (!price) return '';
+    return price.includes('€') ? price : `${price}€`;
+  }
+
   function openModal(courseName, price) {
     currentCourseName = courseName;
-    currentCoursePrice = price;
+    currentCoursePrice = formatPrice(price);
     if (titleEl) titleEl.textContent = `Curso ${courseName}`;
-    if (priceEl) priceEl.textContent = `${price}€`;
+    if (priceEl) priceEl.textContent = currentCoursePrice;
     modal.classList.add('active');
   }
 
@@ -1039,7 +1071,7 @@ function initCourseModal() {
     btnStripe.addEventListener('click', () => {
       showToast(`💳 Redirigiendo a pasarela segura de Stripe para el Curso ${currentCourseName}...`, 'info');
       setTimeout(() => {
-        alert(`Simulador de Pasarela Stripe:\n\nCurso: ${currentCourseName}\nTotal a pagar: ${currentCoursePrice}€\n\n(En producción, aquí el usuario es redirigido a tu Stripe Payment Link oficial).`);
+        alert(`Simulador de Pasarela Stripe:\n\nCurso: ${currentCourseName}\nTotal a pagar: ${currentCoursePrice}\n\n(En producción, aquí el usuario es redirigido a tu Stripe Payment Link oficial).`);
         closeModal();
       }, 800);
     });
@@ -1051,7 +1083,7 @@ function initCourseModal() {
       closeModal();
       const messageField = document.getElementById('form-message');
       if (messageField) {
-        messageField.value = `Hola, estoy interesado en reservar el Curso ${currentCourseName} (${currentCoursePrice}€). Por favor confirmadme fechas disponibles.`;
+        messageField.value = `Hola, estoy interesado en reservar el Curso ${currentCourseName} (${currentCoursePrice}). Por favor confirmadme fechas disponibles.`;
         messageField.focus();
       }
       const contactSec = document.getElementById('contacto');

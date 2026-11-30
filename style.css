@@ -212,6 +212,7 @@ p {
   width: auto;
   max-width: 360px;
   object-fit: contain;
+  border-radius: 12px;
   filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.12));
   transition: var(--transition);
 }
@@ -221,6 +222,7 @@ p {
   width: auto;
   max-width: 340px;
   object-fit: contain;
+  border-radius: 12px;
   transition: var(--transition);
 }
 
@@ -2291,5 +2293,160 @@ html {
     left: auto;
     bottom: 12px;
     max-width: calc(100% - 24px);
+  }
+}
+
+/* ==========================================
+   DISCIPLINE TABS & POST-COURSE SUPPORT
+   ========================================== */
+.discipline-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+}
+
+.discipline-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  border: 2px solid var(--border-color);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-family: var(--font-main);
+  font-size: 0.98rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.discipline-tab:hover {
+  border-color: var(--accent-teal);
+  transform: translateY(-2px);
+}
+
+.discipline-tab.active {
+  background: var(--accent-teal);
+  border-color: var(--accent-teal);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(13, 148, 136, 0.28);
+}
+
+.discipline-panel {
+  display: none;
+  animation: fadeInPanel 0.25s ease;
+}
+
+.discipline-panel.active {
+  display: block;
+}
+
+@keyframes fadeInPanel {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.snowkite-rates {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 10px 0 14px 0;
+}
+
+.snowkite-rate-pill {
+  background: var(--bg-secondary, rgba(13, 148, 136, 0.08));
+  border-left: 3px solid var(--accent-teal);
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.92rem;
+  color: var(--text-primary);
+}
+
+.snowkite-rate-pill strong {
+  color: var(--accent-teal);
+  font-size: 1.05rem;
+}
+
+.snowkite-rate-pill span {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.post-course-support {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+.post-course-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 24px auto;
+}
+
+.post-course-header .badge {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.post-course-header h3 {
+  font-size: 1.45rem;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.post-course-header p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.support-item-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+  border-radius: var(--radius-md);
+  background: var(--bg-primary, #f8fafc);
+  border: 1px solid var(--border-color);
+}
+
+.support-icon {
+  font-size: 1.8rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.support-item-card h4 {
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+  color: var(--text-primary);
+}
+
+.support-item-card p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media (max-width: 576px) {
+  .post-course-support {
+    padding: 20px 16px;
+  }
+  .discipline-tab {
+    padding: 10px 18px;
+    font-size: 0.9rem;
   }
 }
