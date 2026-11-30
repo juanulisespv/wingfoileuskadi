@@ -194,15 +194,15 @@ function initWeather() {
   // Evaluates wingfoil conditions by wind speed (knots)
   function evaluateConditions(windKts, gustKts) {
     if (windKts < 8) {
-      return { cls: 'status-caution', icon: '🟡', text: 'Viento flojo. No apto para wingfoil. Ideal para SUP y remo.' };
+      return { cls: 'status-caution', icon: '', text: 'Viento flojo. No apto para wingfoil. Ideal para SUP y remo.' };
     } else if (windKts >= 8 && windKts <= 12) {
-      return { cls: 'status-caution', icon: '🟡', text: `Brisa ligera (${Math.round(windKts)} kts). Condiciones iniciales, mejor con alas grandes (4-5m).` };
+      return { cls: 'status-caution', icon: '', text: `Brisa ligera (${Math.round(windKts)} kts). Condiciones iniciales, mejor con alas grandes (4-5m).` };
     } else if (windKts > 12 && windKts <= 25 && gustKts <= 32) {
-      return { cls: 'status-optimal', icon: '🟢', text: `¡Condiciones óptimas para wingfoil! (${Math.round(windKts)} kts). Todos los niveles pueden navegar.` };
+      return { cls: 'status-optimal', icon: '', text: `¡Condiciones óptimas para wingfoil! (${Math.round(windKts)} kts). Todos los niveles pueden navegar.` };
     } else if (windKts > 25 && windKts <= 32) {
-      return { cls: 'status-caution', icon: '🟠', text: `Viento fuerte (${Math.round(windKts)} kts). Solo para riders avanzados. Consultar con instructor.` };
+      return { cls: 'status-caution', icon: '', text: `Viento fuerte (${Math.round(windKts)} kts). Solo para riders avanzados. Consultar con instructor.` };
     } else {
-      return { cls: 'status-danger', icon: '🔴', text: `Viento extremo (${Math.round(windKts)} kts). Navegación NO recomendada. Peligro.` };
+      return { cls: 'status-danger', icon: '', text: `Viento extremo (${Math.round(windKts)} kts). Navegación NO recomendada. Peligro.` };
     }
   }
 
@@ -286,16 +286,16 @@ function initWeather() {
 
       // --- Show data, update timestamp ---
       const now = new Date().toLocaleString('es-ES', { hour:'2-digit', minute:'2-digit', day:'2-digit', month:'2-digit' });
-      document.getElementById('weather-updated').textContent = `🕐 Actualizado: ${now} · Fuente: Open-Meteo`;
-      if (badgeEl) { badgeEl.textContent = '📡 EN VIVO'; badgeEl.style.opacity = '1'; }
+      document.getElementById('weather-updated').textContent = `Actualizado: ${now} · Fuente: Open-Meteo`;
+      if (badgeEl) { badgeEl.textContent = 'EN VIVO'; badgeEl.style.opacity = '1'; }
 
       if (loadingEl) loadingEl.style.display = 'none';
       if (dataEl)    dataEl.style.display    = 'block';
 
     } catch (err) {
       console.error('Weather fetch error:', err);
-      if (loadingEl) loadingEl.innerHTML = '<p style="color:#ef4444;font-size:0.85rem;">⚠️ No se pudo obtener el tiempo. Comprueba tu conexión.</p>';
-      if (badgeEl)   { badgeEl.textContent = '⚠️ Sin datos'; badgeEl.style.opacity = '0.6'; }
+      if (loadingEl) loadingEl.innerHTML = '<p style="color:#ef4444;font-size:0.85rem;">No se pudo obtener el tiempo. Comprueba tu conexión.</p>';
+      if (badgeEl)   { badgeEl.textContent = 'Sin datos'; badgeEl.style.opacity = '0.6'; }
     } finally {
       btnRefresh.classList.remove('spinning');
     }
@@ -633,7 +633,7 @@ function initSpotForecasts() {
       loaded[spotId] = true;
     } catch (err) {
       console.error(err);
-      el.innerHTML = `<p style="margin-top:10px; font-size:0.82rem; color:var(--text-light);">⚠️ No se pudo cargar la previsión.</p>`;
+      el.innerHTML = `<p style="margin-top:10px; font-size:0.82rem; color:var(--text-light);">No se pudo cargar la previsión.</p>`;
     }
   }
 
@@ -771,13 +771,13 @@ function initWizard() {
     
     // Logic for course matches
     if ((selections.sportExp === 'yes' && selections.windExp === 'yes') || selections.objective === 'foil') {
-      resultTitle.innerHTML = '⚡ Curso de Perfeccionamiento';
+      resultTitle.innerHTML = 'Curso de Perfeccionamiento';
       resultDesc.innerHTML = 'Ya posees experiencia en tablas y viento. Podemos ir directos a perfeccionar tu técnica con el ala Wing y el Foil, optimizando tu vuelo sobre el agua y trasluchadas (jibes) avanzadas.';
     } else if (selections.groupSize === 'pareja') {
-      resultTitle.innerHTML = '👥 Curso de Iniciación Acompañado';
+      resultTitle.innerHTML = 'Curso de Iniciación Acompañado';
       resultDesc.innerHTML = 'Aprenderéis juntos las bases del Wingfoil en el agua plana del embalse, ya seáis pareja, amigos o familiares. Os equiparemos con material F-One específico para vuestro nivel. ¡La mejor experiencia para compartir!';
     } else {
-      resultTitle.innerHTML = '🟢 Curso de Iniciación';
+      resultTitle.innerHTML = 'Curso de Iniciación';
       resultDesc.innerHTML = 'Tu mejor opción es empezar desde los cimientos. Te enseñaremos rumbos de viento, estabilidad y manejo del ala Wing en el agua plana del embalse. ¡Seguridad y diversión garantizadas!';
     }
 
@@ -943,7 +943,7 @@ function initContact() {
     const message = document.getElementById('form-message').value.trim();
 
     if (!name || !email || !message) {
-      showToast('⚠️ Por favor, rellena todos los campos obligatorios.', 'error');
+      showToast('Por favor, rellena todos los campos obligatorios.', 'error');
       return;
     }
 
@@ -951,7 +951,7 @@ function initContact() {
     contactForm.reset();
     
     // UI Feedback
-    showToast('✉️ ¡Consulta enviada con éxito! Te responderemos lo antes posible.', 'success');
+    showToast('¡Consulta enviada con éxito! Te responderemos lo antes posible.', 'success');
   });
 }
 
@@ -1069,7 +1069,7 @@ function initCourseModal() {
   // Stripe Payment Option
   if (btnStripe) {
     btnStripe.addEventListener('click', () => {
-      showToast(`💳 Redirigiendo a pasarela segura de Stripe para el Curso ${currentCourseName}...`, 'info');
+      showToast(`Redirigiendo a pasarela segura de Stripe para el Curso ${currentCourseName}...`, 'info');
       setTimeout(() => {
         alert(`Simulador de Pasarela Stripe:\n\nCurso: ${currentCourseName}\nTotal a pagar: ${currentCoursePrice}\n\n(En producción, aquí el usuario es redirigido a tu Stripe Payment Link oficial).`);
         closeModal();
@@ -1090,7 +1090,7 @@ function initCourseModal() {
       if (contactSec) {
         contactSec.scrollIntoView({ behavior: 'smooth' });
       }
-      showToast('📝 Hemos preparado el formulario con tu curso seleccionado.', 'success');
+      showToast('Hemos preparado el formulario con tu curso seleccionado.', 'success');
     });
   }
 }
@@ -1145,7 +1145,7 @@ function initCookieConsent() {
       if (banner) banner.classList.remove('visible');
       loadGoogleAnalytics(GA_MEASUREMENT_ID);
       if (typeof showToast === 'function') {
-        showToast('🍪 Preferencia de cookies guardada (Aceptadas)', 'success');
+        showToast('Preferencia de cookies guardada (Aceptadas)', 'success');
       }
     });
   }
@@ -1155,7 +1155,7 @@ function initCookieConsent() {
       localStorage.setItem('cookie_consent', 'rejected');
       if (banner) banner.classList.remove('visible');
       if (typeof showToast === 'function') {
-        showToast('🍪 Preferencia de cookies guardada (Rechazadas)', 'info');
+        showToast('Preferencia de cookies guardada (Rechazadas)', 'info');
       }
     });
   }
@@ -1198,7 +1198,7 @@ function initCookieConsent() {
       closeModal();
       if (banner) banner.classList.add('visible');
       if (typeof showToast === 'function') {
-        showToast('🍪 Puedes seleccionar de nuevo tu preferencia.', 'info');
+        showToast('Puedes seleccionar de nuevo tu preferencia.', 'info');
       }
     });
   }
