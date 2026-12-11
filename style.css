@@ -1913,6 +1913,28 @@ p {
   transition: transform 0.4s ease;
 }
 
+#panel-parawing .course-card-image-wrapper {
+  height: auto;
+  aspect-ratio: 1;
+}
+
+#panel-parawing .card:first-child .course-card-image {
+  object-position: center 10%;
+}
+
+#panel-snowkite .course-card-image-wrapper {
+  height: auto;
+  aspect-ratio: 5 / 4;
+}
+
+#panel-snowkite .card:first-child .course-card-image {
+  object-position: right center;
+}
+
+#panel-snowkite .card:nth-child(2) .course-card-image {
+  object-position: center 20%;
+}
+
 .card:hover .course-card-image {
   transform: scale(1.06);
 }

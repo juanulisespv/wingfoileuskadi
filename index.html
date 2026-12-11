@@ -195,9 +195,8 @@
               </div>
 
               <div style="position: relative; overflow: hidden; border-radius: var(--radius-lg);">
-                <video autoplay loop muted playsinline preload="auto" poster="img/video/chica-pantano.webp"
-                  class="section-side-image">
-                  <source src="img/video/chica-pantano.mp4" type="video/mp4">
+                <video autoplay loop muted playsinline preload="none" poster="img/video/chica-pantano.webp"
+                  class="section-side-image" data-video-src="img/video/chica-pantano.mp4">
                   Tu navegador no soporta el formato de vídeo HTML5.
                 </video>
               </div>
@@ -244,7 +243,7 @@
                   Jornada 1 · 70 €/h</div>
                 <div class="course-card-image-wrapper">
                   <img src="img/chica-tierra.webp" alt="Curso Wingfoil Jornada 1 Iniciación" class="course-card-image"
-                    width="658" height="438" loading="lazy">
+                    width="1400" height="763" loading="lazy">
                 </div>
                 <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
                   <div class="card-icon"
@@ -280,7 +279,7 @@
                   Jornada 2 · 70 €/h</div>
                 <div class="course-card-image-wrapper">
                   <img src="img/chico-ala.webp" alt="Curso Wingfoil Jornada 2 Perfeccionamiento"
-                    class="course-card-image" width="674" height="368" loading="lazy">
+                    class="course-card-image" width="1400" height="763" loading="lazy">
                 </div>
                 <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
                   <div class="card-icon"
@@ -314,8 +313,8 @@
               <!-- Wingfoil Curso por Parejas -->
               <div class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
                 <div class="course-card-image-wrapper">
-                  <img src="img/pareja_2.webp" alt="Curso por Parejas Wingfoil" class="course-card-image" width="662"
-                    height="441" loading="lazy">
+                  <img src="img/pareja_2.webp" alt="Curso por Parejas Wingfoil" class="course-card-image" width="1400"
+                    height="932" loading="lazy">
                 </div>
                 <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
                   <div class="card-icon"
@@ -358,8 +357,10 @@
                   style="position: absolute; top: 12px; right: 12px; background: var(--accent-teal); color: white; padding: 4px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem; z-index: 3;">
                   Jornada 1 · 70 €/h</div>
                 <div class="course-card-image-wrapper">
-                  <img src="img/chica_1.webp" alt="Curso Parawing Jornada 1 Iniciación" class="course-card-image"
-                    width="658" height="438" loading="lazy">
+                  <img src="img/parawing-1.webp"
+                    srcset="img/parawing-1-480.webp 480w, img/parawing-1-800.webp 800w, img/parawing-1.webp 1097w"
+                    sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 768px) calc(100vw - 48px), (max-width: 1200px) calc((100vw - 112px) / 3), 363px" alt="Deportista practicando el manejo de un ala amarilla junto a la tabla"
+                    class="course-card-image" width="1097" height="1200" loading="lazy">
                 </div>
                 <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
                   <div class="card-icon"
@@ -393,8 +394,10 @@
                   style="position: absolute; top: 12px; right: 12px; background: var(--text-primary); color: white; padding: 4px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem; z-index: 3;">
                   Jornada 2 · 70 €/h</div>
                 <div class="course-card-image-wrapper">
-                  <img src="img/chico-navegando.webp" alt="Curso Parawing Jornada 2 Perfeccionamiento"
-                    class="course-card-image" width="674" height="368" loading="lazy">
+                  <img src="img/parawing-2.webp"
+                    srcset="img/parawing-2-480.webp 480w, img/parawing-2-800.webp 800w, img/parawing-2.webp 1097w"
+                    sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 768px) calc(100vw - 48px), (max-width: 1200px) calc((100vw - 112px) / 3), 363px" alt="Deportista navegando sobre el foil con un ala amarilla"
+                    class="course-card-image" width="1097" height="1200" loading="lazy">
                 </div>
                 <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
                   <div class="card-icon"
@@ -426,8 +429,10 @@
               <!-- Parawing Parejas / A medida -->
               <div class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
                 <div class="course-card-image-wrapper">
-                  <img src="img/pareja.webp" alt="Curso Parawing por Parejas" class="course-card-image" width="662"
-                    height="441" loading="lazy">
+                  <img src="img/parawing-3.webp"
+                    srcset="img/parawing-3-480.webp 480w, img/parawing-3-800.webp 800w, img/parawing-3.webp 1200w"
+                    sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 768px) calc(100vw - 48px), (max-width: 1200px) calc((100vw - 112px) / 3), 363px" alt="Deportista elevándose sobre el agua con un ala azul"
+                    class="course-card-image" width="1200" height="1200" loading="lazy">
                 </div>
                 <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
                   <div class="card-icon"
@@ -471,8 +476,10 @@
                   style="position: absolute; top: 12px; right: 12px; background: var(--accent-teal); color: white; padding: 4px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem; z-index: 3;">
                   Jornada 1 · Iniciación</div>
                 <div class="course-card-image-wrapper">
-                  <img src="img/chico_aprendiendo.webp" alt="Curso Snowkite Jornada 1 Iniciación"
-                    class="course-card-image" width="658" height="438" loading="lazy">
+                  <img src="img/snowkite-1.webp"
+                    srcset="img/snowkite-1-480.webp 480w, img/snowkite-1-800.webp 800w, img/snowkite-1.webp 1200w"
+                    sizes="(max-width: 480px) calc(142vw - 45px), (max-width: 768px) calc(142vw - 68px), (max-width: 1200px) calc(71vw - 57px), 796px" alt="Deportista practicando snowkite con una cometa amarilla"
+                    class="course-card-image" width="1200" height="675" loading="lazy">
                 </div>
                 <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
                   <div class="card-icon"
@@ -516,8 +523,10 @@
                   style="position: absolute; top: 12px; right: 12px; background: var(--text-primary); color: white; padding: 4px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem; z-index: 3;">
                   Jornada 2 · Perfeccionamiento</div>
                 <div class="course-card-image-wrapper">
-                  <img src="img/chico_navegando.webp" alt="Curso Snowkite Jornada 2 Perfeccionamiento"
-                    class="course-card-image" width="674" height="368" loading="lazy">
+                  <img src="img/snowkite-2.webp"
+                    srcset="img/snowkite-2-480.webp 480w, img/snowkite-2-800.webp 800w, img/snowkite-2.webp 1200w"
+                    sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 768px) calc(100vw - 48px), (max-width: 1200px) calc((100vw - 80px) / 2), 560px" alt="Esquiador girando en la nieve con una cometa azul"
+                    class="course-card-image" width="1200" height="1200" loading="lazy">
                 </div>
                 <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
                   <div class="card-icon"
@@ -957,8 +966,8 @@
                 style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
                 <div style="position: relative; overflow: hidden; height: 210px;">
                   <span class="product-brand-badge" style="z-index: 2;">F-One</span>
-                  <img src="img/chico-ala.webp" alt="F-One Strike Wing" class="product-image-real" width="674"
-                    height="368" loading="lazy">
+                  <img src="img/chico-ala.webp" alt="F-One Strike Wing" class="product-image-real" width="1400"
+                    height="763" loading="lazy">
                 </div>
                 <div style="padding: 20px; display: flex; flex-direction: column; flex-grow: 1;">
                   <span class="product-tag">Alas / Wings</span>
@@ -978,8 +987,8 @@
                 style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
                 <div style="position: relative; overflow: hidden; height: 210px;">
                   <span class="product-brand-badge" style="z-index: 2;">F-One</span>
-                  <img src="img/chica-tierra.webp" alt="F-One Rocket Wing Board" class="product-image-real" width="665"
-                    height="438" loading="lazy">
+                  <img src="img/chica-tierra.webp" alt="F-One Rocket Wing Board" class="product-image-real" width="1400"
+                    height="763" loading="lazy">
                 </div>
                 <div style="padding: 20px; display: flex; flex-direction: column; flex-grow: 1;">
                   <span class="product-tag">Tablas / Boards</span>
@@ -1000,8 +1009,8 @@
                 style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
                 <div style="position: relative; overflow: hidden; height: 210px;">
                   <span class="product-brand-badge" style="z-index: 2;">F-One</span>
-                  <img src="img/chico15.webp" alt="F-One Gravity Hydrofoil Set" class="product-image-real" width="665"
-                    height="438" loading="lazy">
+                  <img src="img/chico15.webp" alt="F-One Gravity Hydrofoil Set" class="product-image-real" width="1400"
+                    height="787" loading="lazy">
                 </div>
                 <div style="padding: 20px; display: flex; flex-direction: column; flex-grow: 1;">
                   <span class="product-tag">Foil / Mástit & Alas</span>
@@ -1022,7 +1031,7 @@
                 <div style="position: relative; overflow: hidden; height: 210px;">
                   <span class="product-brand-badge" style="background: var(--accent-teal); z-index: 2;">Manera</span>
                   <img src="img/chica_escuela.webp" alt="Manera Seafarer Neopreno" class="product-image-real"
-                    width="665" height="438" loading="lazy">
+                    width="1400" height="763" loading="lazy">
                 </div>
                 <div style="padding: 20px; display: flex; flex-direction: column; flex-grow: 1;">
                   <span class="product-tag">Neoprenos / Wetsuits</span>
@@ -1042,8 +1051,8 @@
                 style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
                 <div style="position: relative; overflow: hidden; height: 210px;">
                   <span class="product-brand-badge" style="background: var(--accent-teal); z-index: 2;">Manera</span>
-                  <img src="img/pareja_2.webp" alt="Manera Chaleco de Impacto" class="product-image-real" width="662"
-                    height="441" loading="lazy">
+                  <img src="img/pareja_2.webp" alt="Manera Chaleco de Impacto" class="product-image-real" width="1400"
+                    height="932" loading="lazy">
                 </div>
                 <div style="padding: 20px; display: flex; flex-direction: column; flex-grow: 1;">
                   <span class="product-tag">Chalecos & Seguridad</span>
@@ -1064,7 +1073,7 @@
                 <div style="position: relative; overflow: hidden; height: 210px;">
                   <span class="product-brand-badge" style="background: var(--accent-teal); z-index: 2;">Manera</span>
                   <img src="img/chica_301.webp" alt="Manera Leash de Muñeca y Cintura" class="product-image-real"
-                    width="665" height="499" loading="lazy">
+                    width="1400" height="1050" loading="lazy">
                 </div>
                 <div style="padding: 20px; display: flex; flex-direction: column; flex-grow: 1;">
                   <span class="product-tag">Accesorios / Leashes</span>
@@ -1095,7 +1104,7 @@
 
           <div class="gallery-grid">
             <div class="gallery-card">
-              <img src="img/chica_301.webp" alt="Rider navegando en agua plana" width="665" height="499" loading="lazy">
+              <img src="img/chica_301.webp" alt="Rider navegando en agua plana" width="1400" height="1050" loading="lazy">
               <div class="gallery-caption">
                 <h3>Vuelo Estable</h3>
                 <p>Navegación fluida sobre agua plana</p>
@@ -1103,7 +1112,7 @@
             </div>
 
             <div class="gallery-card">
-              <img src="img/chica-navegando-1.webp" alt="Control de ala Wingfoil en el pantano" width="665" height="999"
+              <img src="img/chica-navegando-1.webp" alt="Control de ala Wingfoil en el pantano" width="1023" height="1537"
                 loading="lazy">
               <div class="gallery-caption">
                 <h3>Manejo del Wing</h3>
@@ -1112,7 +1121,7 @@
             </div>
 
             <div class="gallery-card">
-              <img src="img/chica-rodillas.webp" alt="Posición de rodillas antes de despegar" width="728" height="490"
+              <img src="img/chica-rodillas.webp" alt="Posición de rodillas antes de despegar" width="1400" height="942"
                 loading="lazy">
               <div class="gallery-caption">
                 <h3>Transición al Foil</h3>
@@ -1121,7 +1130,7 @@
             </div>
 
             <div class="gallery-card">
-              <img src="img/chico15.webp" alt="Equipamiento en la orilla del pantano" width="871" height="490"
+              <img src="img/chico15.webp" alt="Equipamiento en la orilla del pantano" width="1400" height="787"
                 loading="lazy">
               <div class="gallery-caption">
                 <h3>Equipamiento Profesional</h3>

@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initCatalog();
   initContact();
   initDisciplineTabs();
+  initDeferredVideo();
   initCourseModal();
   initBackgroundVideos();
   initCookieConsent();
@@ -1016,6 +1017,24 @@ function initDisciplineTabs() {
       });
     });
   });
+}
+
+function initDeferredVideo() {
+  const video = document.querySelector('video[data-video-src]');
+  if (!video) return;
+
+  if (!('IntersectionObserver' in window)) {
+    video.src = video.dataset.videoSrc;
+    return;
+  }
+
+  const observer = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    video.src = video.dataset.videoSrc;
+    observer.disconnect();
+  }, { rootMargin: '100px 0px' });
+
+  observer.observe(video);
 }
 
 // ==========================================
